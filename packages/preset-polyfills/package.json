@@ -33,7 +33,7 @@
     "@babel/preset-env": "^7.29.2",
     "@babel/preset-typescript": "^7.28.5",
     "babel-loader": "^10.0.0",
-    "browserslist": "^4.28.1",
+    "browserslist": "^4.29.6",
     "core-js": "^3.49.0"
   }
 }
