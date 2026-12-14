@@ -105,7 +105,7 @@ jobs:
 
       # Trusted publishing (OIDC): no npm token. A prerelease goes to `next`.
       - name: Publish @studiometa/webpack-config
-        uses: JS-DevTools/npm-publish@0fd2f4369c5d6bcfcde6091a7c527d810b9b5c3f # v4.1.5
+        uses: JS-DevTools/npm-publish@adb65b3e0d15329b47ad3b279d8b5afd05ef77ad # v4.1.6
         with:
           package: packages/webpack-config
           access: public
@@ -113,7 +113,7 @@ jobs:
           tag: ${{ needs.release.outputs.dist-tag }}
 
       - name: Publish @studiometa/webpack-config-preset-markdown
-        uses: JS-DevTools/npm-publish@0fd2f4369c5d6bcfcde6091a7c527d810b9b5c3f # v4.1.5
+        uses: JS-DevTools/npm-publish@adb65b3e0d15329b47ad3b279d8b5afd05ef77ad # v4.1.6
         with:
           package: packages/preset-markdown
           access: public
@@ -121,7 +121,7 @@ jobs:
           tag: ${{ needs.release.outputs.dist-tag }}
 
       - name: Publish @studiometa/webpack-config-preset-polyfills
-        uses: JS-DevTools/npm-publish@0fd2f4369c5d6bcfcde6091a7c527d810b9b5c3f # v4.1.5
+        uses: JS-DevTools/npm-publish@adb65b3e0d15329b47ad3b279d8b5afd05ef77ad # v4.1.6
         with:
           package: packages/preset-polyfills
           access: public
@@ -129,7 +129,7 @@ jobs:
           tag: ${{ needs.release.outputs.dist-tag }}
 
       - name: Publish @studiometa/webpack-config-preset-prototyping
-        uses: JS-DevTools/npm-publish@0fd2f4369c5d6bcfcde6091a7c527d810b9b5c3f # v4.1.5
+        uses: JS-DevTools/npm-publish@adb65b3e0d15329b47ad3b279d8b5afd05ef77ad # v4.1.6
         with:
           package: packages/preset-prototyping
           access: public
@@ -137,7 +137,7 @@ jobs:
           tag: ${{ needs.release.outputs.dist-tag }}
 
       - name: Publish @studiometa/webpack-config-preset-tailwindcss-4
-        uses: JS-DevTools/npm-publish@0fd2f4369c5d6bcfcde6091a7c527d810b9b5c3f # v4.1.5
+        uses: JS-DevTools/npm-publish@adb65b3e0d15329b47ad3b279d8b5afd05ef77ad # v4.1.6
         with:
           package: packages/preset-tailwindcss-4
           access: public
@@ -145,7 +145,7 @@ jobs:
           tag: ${{ needs.release.outputs.dist-tag }}
 
       - name: Publish @studiometa/webpack-config-preset-vue-2
-        uses: JS-DevTools/npm-publish@0fd2f4369c5d6bcfcde6091a7c527d810b9b5c3f # v4.1.5
+        uses: JS-DevTools/npm-publish@adb65b3e0d15329b47ad3b279d8b5afd05ef77ad # v4.1.6
         with:
           package: packages/preset-vue-2
           access: public
@@ -153,7 +153,7 @@ jobs:
           tag: ${{ needs.release.outputs.dist-tag }}
 
       - name: Publish @studiometa/webpack-config-preset-vue-3
-        uses: JS-DevTools/npm-publish@0fd2f4369c5d6bcfcde6091a7c527d810b9b5c3f # v4.1.5
+        uses: JS-DevTools/npm-publish@adb65b3e0d15329b47ad3b279d8b5afd05ef77ad # v4.1.6
         with:
           package: packages/preset-vue-3
           access: public
